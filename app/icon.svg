@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#141414"/>
+  <path d="M33 9 C51 8 57 20 56 33 C55 50 43 56 31 56 C17 56 8 46 8 32 C9 19 20 10 37 11" fill="none" stroke="#b8301c" stroke-width="4" stroke-linecap="round"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="20" fill="#eceae4">DRe</text>
+</svg>
