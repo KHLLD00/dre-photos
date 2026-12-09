@@ -14,9 +14,9 @@ export default function WhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp"
-      className="fixed right-5 bottom-5 z-50 bg-white px-4 py-3 shadow-lg ring-1 ring-ink/10 hover:ring-ink/30"
+      className="fixed right-5 bottom-5 z-50 flex size-14 items-center justify-center rounded-full bg-white shadow-lg ring-1 ring-ink/10 hover:ring-ink/30"
     >
-      <Image src={logo} alt="" height={22} className="h-[22px] w-auto" />
+      <Image src={logo} alt="" className="size-8" />
     </a>
   );
 }
