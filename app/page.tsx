@@ -3,7 +3,7 @@ import Link from "next/link";
 import BookingBlock from "@/components/BookingBlock";
 import Marker from "@/components/Marker";
 import ServiceCard from "@/components/ServiceCard";
-import { frameNo, photo, photos } from "@/lib/photos";
+import { photo, photos } from "@/lib/photos";
 import { services } from "@/lib/services";
 import { site } from "@/lib/site";
 
@@ -56,10 +56,7 @@ export default function Home() {
               {circled.includes(p.id) && (
                 <Marker className="-top-2 -left-2 h-[calc(100%-0.5rem)] w-[calc(100%+1rem)]" strokeWidth={3} />
               )}
-              <span className="flex justify-between font-mono text-[10px] text-paper/60">
-                <span>{frameNo(p.id)}</span>
-                <span className="hidden sm:inline">{p.category.toUpperCase()}</span>
-              </span>
+              <span className="font-mono text-[10px] text-paper/60">{p.category.toUpperCase()}</span>
             </Link>
           ))}
         </div>

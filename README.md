@@ -25,7 +25,7 @@ npm run build && npm start
 1. Put the JPG in `assets/photos/` (about 1800px on the long side is plenty).
 2. Import it in `lib/photos.ts` and add an entry with a category and alt text.
 
-It then shows on the Work page with its frame number, and Next.js serves resized AVIF/WebP copies automatically.
+It then shows on the Work page under its category, and Next.js serves resized AVIF/WebP copies automatically.
 
 ### Booking
 

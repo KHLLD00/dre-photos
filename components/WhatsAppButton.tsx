@@ -1,7 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { whatsappLink } from "@/lib/site";
+import logo from "@/assets/whatsapp-logo.svg";
 
 export default function WhatsAppButton() {
   if (usePathname() === "/book") return null;
@@ -12,12 +14,9 @@ export default function WhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp"
-      className="fixed right-5 bottom-5 z-50 flex items-center gap-2 bg-marker px-4 py-3 font-mono text-xs text-white shadow-lg hover:bg-ink"
+      className="fixed right-5 bottom-5 z-50 bg-white px-4 py-3 shadow-lg ring-1 ring-ink/10 hover:ring-ink/30"
     >
-      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-        <path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3L3 21z" />
-      </svg>
-      WHATSAPP
+      <Image src={logo} alt="" height={22} className="h-[22px] w-auto" />
     </a>
   );
 }

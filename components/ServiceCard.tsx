@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { frameNo } from "@/lib/photos";
 import type { Service } from "@/lib/services";
 
 type Props = {
@@ -35,9 +34,6 @@ export default function ServiceCard({ service, className = "", sizes }: Props) {
       )}
 
       <div className="relative flex flex-col gap-3">
-        <span className="font-mono text-xs text-amber">
-          FRAME {frameNo(service.photo.id)}
-        </span>
         <h3 className="text-3xl leading-none font-extrabold tracking-tight sm:text-4xl">{service.name}</h3>
         <p className="max-w-md text-[15px] leading-relaxed text-white/80">{service.line}</p>
         <div className="mt-2 flex items-center justify-between gap-4 font-mono text-xs">

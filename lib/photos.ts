@@ -44,7 +44,3 @@ export function photo(id: string) {
   if (!found) throw new Error(`Unknown photo: ${id}`);
   return found;
 }
-
-export function frameNo(id: string) {
-  return String(photos.findIndex((p) => p.id === id) + 1).padStart(2, "0") + "A";
-}

@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef } from "react";
 import Marker from "@/components/Marker";
-import { frameNo, type Photo } from "@/lib/photos";
+import type { Photo } from "@/lib/photos";
 
 type Props = {
   items: Photo[];
@@ -64,14 +64,12 @@ export default function Lightbox({ items, index, onChange, onClose }: Props) {
       ref={dialogRef}
       role="dialog"
       aria-modal="true"
-      aria-label={`Frame ${frameNo(current.id)}, ${current.category}`}
+      aria-label={`${current.category} photo, ${index + 1} of ${items.length}`}
       onKeyDown={onKeyDown}
       className="fixed inset-0 z-[60] flex flex-col bg-film text-paper"
     >
       <div className="flex items-center justify-between gap-4 px-5 py-4 font-mono text-xs sm:px-8">
-        <span>
-          <span className="text-amber">{frameNo(current.id)}</span> / {current.category.toUpperCase()}
-        </span>
+        <span className="text-amber">{current.category.toUpperCase()}</span>
         <div className="flex items-center gap-6">
           <span className="text-paper/60">
             {String(index + 1).padStart(2, "0")} OF {String(items.length).padStart(2, "0")}
@@ -139,7 +137,7 @@ export default function Lightbox({ items, index, onChange, onClose }: Props) {
             type="button"
             data-index={i}
             onClick={() => onChange(i)}
-            aria-label={`Show frame ${frameNo(p.id)}`}
+            aria-label={`Show photo ${i + 1}`}
             aria-current={i === index}
             className="relative shrink-0 p-1.5"
           >

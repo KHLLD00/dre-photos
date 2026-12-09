@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import Lightbox from "@/components/Lightbox";
 import Marker from "@/components/Marker";
-import { frameNo, photos, type Category } from "@/lib/photos";
+import { photos, type Category } from "@/lib/photos";
 
 const categories: Category[] = ["Weddings", "Events", "Portraits", "Lifestyle"];
 type Filter = "all" | Category;
@@ -57,7 +57,7 @@ export default function WorkGallery() {
             <button
               type="button"
               onClick={() => setOpen(i)}
-              aria-label={`Open frame ${frameNo(p.id)}: ${p.alt}`}
+              aria-label={`Open photo: ${p.alt}`}
               className="group block w-full overflow-hidden bg-film"
             >
               <Image
@@ -68,10 +68,7 @@ export default function WorkGallery() {
                 className="h-auto w-full transition-transform duration-700 group-hover:scale-[1.03]"
               />
             </button>
-            <figcaption className="mt-2 flex justify-between font-mono text-[11px] text-muted">
-              <span>{frameNo(p.id)}</span>
-              <span>{p.category.toUpperCase()}</span>
-            </figcaption>
+            <figcaption className="mt-2 font-mono text-[11px] text-muted">{p.category.toUpperCase()}</figcaption>
           </figure>
         ))}
       </div>

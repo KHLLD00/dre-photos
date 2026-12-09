@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import BookingBlock from "@/components/BookingBlock";
-import { frameNo } from "@/lib/photos";
 import { services } from "@/lib/services";
 import { site } from "@/lib/site";
 
@@ -65,8 +64,7 @@ export default function ServicesPage() {
                   style={{ objectPosition: s.photo.focus }}
                 />
               </div>
-              <figcaption className="flex justify-between font-mono text-[11px] text-muted">
-                <span>FRAME {frameNo(s.photo.id)}</span>
+              <figcaption className="font-mono text-[11px] text-muted">
                 <Link href={`/work?filter=${s.photo.category.toLowerCase()}`} className="hover:text-marker">
                   MORE {s.photo.category.toUpperCase()}
                 </Link>
